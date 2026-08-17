@@ -1,0 +1,6 @@
+{
+  "name": "India Major Sports & Mega Events Tracker",
+  "description": "Discover upcoming major sporting events happening in India and global games like the Olympics, Commonwealth Games, Asian Games, ICC Cricket World Cups, and India's 2036 Olympic bid with an interactive calendar and Gemini AI sports assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
